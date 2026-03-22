@@ -18,7 +18,7 @@ Clear-Host
 #  Example:
 #  https://raw.githubusercontent.com/YOURNAME/mikeys-tweaks/main/MikeysTweaks.ps1
 # ════════════════════════════════════════════════════════════
-$scriptUrl = "https://raw.githubusercontent.com/YOURNAME/mikeys-tweaks/main/MikeysTweaks.ps1"
+$scriptUrl = "https://raw.githubusercontent.com/fewnrl/mikeys-tweaks/refs/heads/main/MikeysTweaks.ps1"
 
 # ════════════════════════════════════════════════════════════
 #  BANNER
